@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты и запись — Ясный шаг</title>
+  <meta name="description" content="Записаться на 15-минутное знакомство с детским нейропсихологом Анной Лебедевой. Демо-форма макета.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#F6F1E8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div id="site-header"></div>
+  <noscript><div class="noscript">Для меню и отправки демо-формы нужен JavaScript. Контактные данные доступны и без него.</div></noscript>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="home.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Контакты</span>
+        </nav>
+        <div style="max-width: 830px;">
+          <p class="eyebrow">Контакты и запись</p>
+          <h1 id="page-title">Давайте начнём <em>с разговора.</em></h1>
+          <p class="lead">Заполните короткую форму или позвоните. Я отвечу в течение рабочего дня, задам пару уточняющих вопросов и предложу удобное время для знакомства.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container contact-layout">
+      <aside class="contact-aside">
+        <p class="eyebrow">Как связаться</p>
+        <h2>Написать, позвонить <em>или прийти.</em></h2>
+        <p>Выберите удобный способ. Если пишете в мессенджер, не отправляйте медицинские документы и подробный анамнез — для этого я предложу защищённый способ.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon" data-icon="phone"></span>
+            <div><strong>Телефон</strong><span><a href="tel:+79990000000">+7 999 000-00-00</a><br>Звонок или сообщение в рабочее время</span></div>
+          </li>
+          <li>
+            <span class="contact-icon" data-icon="mail"></span>
+            <div><strong>E-mail</strong><span><a href="mailto:hello@yasny-shag.example">hello@yasny-shag.example</a><br>Отвечу в течение рабочего дня</span></div>
+          </li>
+          <li>
+            <span class="contact-icon" data-icon="pin"></span>
+            <div><strong>Кабинет</strong><span>Москва, Хамовники<br>Точный адрес и схема прохода — после подтверждения записи</span></div>
+          </li>
+          <li>
+            <span class="contact-icon" data-icon="video"></span>
+            <div><strong>Онлайн</strong><span>Знакомство и разбор — по видеосвязи<br>Оценка — по договорённости</span></div>
+          </li>
+          <li>
+            <span class="contact-icon" data-icon="clock"></span>
+            <div><strong>График</strong><span>Пн–пт, 10:00–19:00<br>Онлайн — по договорённости</span></div>
+          </li>
+        </ul>
+
+        <h3 style="font-family: var(--font-display); font-size: 26px; font-weight: 400; margin: 30px 0 14px;">Что будет после заявки</h3>
+        <ol class="after-steps">
+          <li><span class="step-dot" aria-hidden="true">1</span> Отвечу в течение рабочего дня и уточню пару деталей.</li>
+          <li><span class="step-dot" aria-hidden="true">2</span> Коротко обсудим ситуацию и решим, подходит ли вам мой формат.</li>
+          <li><span class="step-dot" aria-hidden="true">3</span> Договоримся о знакомстве — или подскажу, с чего начать, если нужен другой специалист.</li>
+        </ol>
+
+        <div class="emergency-note">
+          <span data-icon="shield"></span>
+          <div><strong>Если нужна срочная медицинская помощь,</strong> звоните 112 или обратитесь к врачу. Этот сайт не является службой экстренной помощи.</div>
+        </div>
+      </aside>
+
+      <section class="form-card" id="booking" aria-labelledby="form-title">
+        <p class="eyebrow">Заявка на знакомство</p>
+        <h2 class="form-heading" id="form-title">Расскажите немного о ситуации</h2>
+        <p class="form-intro">Достаточно нескольких слов. Не нужно знать терминов или ставить диагнозы — я помогу разобраться. Знакомство бесплатное и ни к чему не обязывает.</p>
+
+        <form id="booking-form" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Как к вам обращаться <span class="required-mark" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Анна">
+            </div>
+            <div class="field">
+              <label for="contact">Телефон или e-mail <span class="required-mark" aria-hidden="true">*</span></label>
+              <input id="contact" name="contact" type="text" autocomplete="tel" required placeholder="+7 999 000-00-00">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="age">Возраст ребёнка <span class="required-mark" aria-hidden="true">*</span></label>
+            <select id="age" name="age" required>
+              <option value="" disabled selected>Выберите возраст</option>
+              <option>4 года</option>
+              <option>5 лет</option>
+              <option>6 лет</option>
+              <option>7 лет</option>
+              <option>8 лет</option>
+              <option>9 лет</option>
+              <option>10 лет</option>
+              <option>11 лет</option>
+              <option>12 лет</option>
+              <option>Другой возраст</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="concern">Что вас беспокоит? <span class="muted" style="font-weight: 400;">— если хотите рассказать</span></label>
+            <textarea id="concern" name="concern" rows="4" placeholder="Например: сыну 8 лет, тяжело даётся письмо, быстро устаёт на уроках…"></textarea>
+            <span class="field-hint">Не описывайте здесь подробный анамнез — для этого будет отдельная анкета.</span>
+          </div>
+
+          <fieldset class="fieldset-reset field">
+            <legend>Удобный формат</legend>
+            <div class="radio-cards">
+              <label class="radio-pill"><input type="radio" name="format" value="offline"><span>Очно в Москве</span></label>
+              <label class="radio-pill"><input type="radio" name="format" value="online"><span>Онлайн</span></label>
+              <label class="radio-pill"><input type="radio" name="format" value="unknown" checked><span>Пока не знаю</span></label>
+            </div>
+          </fieldset>
+
+          <div class="consent-field">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent">Я даю согласие на обработку персональных данных для ответа на заявку и записи на консультацию. Согласие можно отозвать. <a href="legal.html#privacy">Политика</a> и <a href="legal.html#consent">согласие</a>.</label>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Отправить заявку <span data-icon="arrow-right"></span></button>
+          <p class="form-note"><strong>Это демо-форма:</strong> данные никуда не отправляются и не сохраняются. На реальном сайте здесь будет защищённая отправка и подтверждение. Не отправляйте медицинские документы через форму.</p>
+        </form>
+
+        <div class="form-success" id="booking-success" role="status" aria-live="polite" hidden>
+          <span class="success-icon" data-icon="check"></span>
+          <h3>Спасибо, <span id="success-name">Анна</span>!</h3>
+          <p>Заявка принята. Это демонстрационный макет: на реальном сайте я отвечу в течение рабочего дня, задам пару уточняющих вопросов и предложу удобное время для знакомства.</p>
+          <p class="small-note">Демо-форма: данные никуда не отправлены и не сохранены.</p>
+          <a class="btn btn-outline" href="home.html">Вернуться на главную</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="icons.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ясный шаг — дизайн-прототип M1</title>
+  <meta name="description" content="Доска дизайн-прототипа сайта частной практики детского нейропсихолога «Ясный шаг».">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#1D493E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="board.css">
+</head>
+<body class="board-body">
+  <a class="skip-link" href="#board-main">Перейти к экранам прототипа</a>
+
+  <header class="board-top">
+    <div class="board-shell">
+      <div class="board-top-row">
+        <div class="board-brand">
+          <span class="board-brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42"><rect x="2" y="23" width="22" height="13" rx="6.5" fill="#214A40"/><rect x="15" y="7" width="25" height="13" rx="6.5" fill="#DE7E5D"/><circle cx="35" cy="32" r="4.5" fill="#E2B45E"/></svg>
+          </span>
+          ясный шаг
+        </div>
+        <div class="board-top-label">M1 · дизайн-прототип<br>21 декабря 2026</div>
+      </div>
+
+      <h1>Спокойный сайт, <em>в котором всё понятно.</em></h1>
+      <p>Один специалист, немедицинское образование. Тёплый редакционный стиль, честные границы и маршрут родителя от «что с ребёнком?» до первого шага. Все имена, цены, контакты и отзывы — демо-данные.</p>
+
+      <div class="board-tabs" role="tablist" aria-label="Экраны прототипа">
+        <button class="board-tab" type="button" role="tab" id="tab-home" aria-controls="screen-home" aria-selected="true" data-tab="home">01 · Главная</button>
+        <button class="board-tab" type="button" role="tab" id="tab-diagnostics" aria-controls="screen-diagnostics" aria-selected="false" data-tab="diagnostics">02 · Диагностика</button>
+        <button class="board-tab" type="button" role="tab" id="tab-about" aria-controls="screen-about" aria-selected="false" data-tab="about">03 · Обо мне</button>
+        <button class="board-tab" type="button" role="tab" id="tab-prices" aria-controls="screen-prices" aria-selected="false" data-tab="prices">04 · Цены</button>
+        <button class="board-tab" type="button" role="tab" id="tab-faq" aria-controls="screen-faq" aria-selected="false" data-tab="faq">05 · Вопросы</button>
+        <button class="board-tab" type="button" role="tab" id="tab-contact" aria-controls="screen-contact" aria-selected="false" data-tab="contact">06 · Запись</button>
+        <button class="board-tab" type="button" role="tab" id="tab-style" aria-controls="screen-style" aria-selected="false" data-tab="style">07 · Стиль</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="board-main" id="board-main">
+    <div class="board-shell">
+
+      <!-- 01 -->
+      <section class="board-screen" id="screen-home" role="tabpanel" aria-labelledby="tab-home" data-screen="home">
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 01</span>
+            <h2>Главная</h2>
+            <p>Первый экран снимает тревогу и объясняет, что делать дальше. Ниже — маршрут: «узнаёте себя?» → «что получите» → «как устроено» → цены → специалист → вопросы → запись.</p>
+          </div>
+          <a class="board-open" href="home.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="home.html" title="Главная — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="home.html" title="Главная — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Первый экран</strong> H1, подзаголовок, две кнопки, портрет-иллюстрация, строка квалификации и честное «Я не врач».</div>
+          <div class="board-note"><strong>Сильные стороны</strong> Блок «что вы получите» показывает фрагмент заключения: не про дефициты, а про сильные стороны, поддержку и план.</div>
+          <div class="board-note"><strong>Без давления</strong> Никаких скидок и таймеров. Есть «занятия — по желанию» и «заключение остаётся у вас».</div>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="board-screen" id="screen-diagnostics" role="tabpanel" aria-labelledby="tab-diagnostics" data-screen="diagnostics" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 02</span>
+            <h2>Диагностика</h2>
+            <p>Главная страх-снимающая страница: что это, когда стоит прийти, когда сначала к врачу, что оценивается, шесть этапов, состав заключения и подготовка ребёнка.</p>
+          </div>
+          <a class="board-open" href="diagnostics.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="diagnostics.html" title="Диагностика — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="diagnostics.html" title="Диагностика — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Границы</strong> «Я не врач», «сначала — к врачу, если…», «чего не будет». Это повышает доверие, а не уменьшает ценность услуги.</div>
+          <div class="board-note"><strong>Понятный процесс</strong> Шесть этапов с длительностью и результатом. Родитель заранее знает, что произойдёт и когда получит заключение.</div>
+          <div class="board-note"><strong>Не «приговор»</strong> Заключение описано как понятный документ, а не медицинский диагноз. ПМПК и школа принимают решение сами.</div>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="board-screen" id="screen-about" role="tabpanel" aria-labelledby="tab-about" data-screen="about" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 03</span>
+            <h2>Обо мне</h2>
+            <p>Личная практика — значит, личность и границы важнее логотипа. Страница отвечает: кто я, как я работаю, чему училась, с чем работаю и когда направляю к другому специалисту.</p>
+          </div>
+          <a class="board-open" href="about.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="about.html" title="Обо мне — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="about.html" title="Обо мне — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Человеческий тон</strong> Не «эксперт с двадцатилетним стажем», а спокойный рассказ о принципах и подходе.</div>
+          <div class="board-note"><strong>Проверяемо</strong> Образование и практика — временной шкалой. В реальном проекте сюда встают настоящее имя, дипломы и супервизия.</div>
+          <div class="board-note"><strong>Границы</strong> Отдельный блок «Я не врач. И это честно» и список ситуаций, где нужен другой специалист.</div>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section class="board-screen" id="screen-prices" role="tabpanel" aria-labelledby="tab-prices" data-screen="prices" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 04</span>
+            <h2>Цены</h2>
+            <p>Не прайс ради прайса, а объяснение состава стоимости: что входит, что оплачивается отдельно, как перенести встречу и почему заключение не зависит от покупки занятий.</p>
+          </div>
+          <a class="board-open" href="prices.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="prices.html" title="Цены — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="prices.html" title="Цены — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Цена = состав</strong> Карточки и таблица показывают, что именно входит в 9 000 ₽. На мобильном таблица превращается в карточки.</div>
+          <div class="board-note"><strong>Честные правила</strong> Оплата, перенос за 24 часа, возврат. Понятно, что делать, если ребёнок заболел.</div>
+          <div class="board-note"><strong>Без привязки</strong> «Вы не обязаны покупать занятия» повторяется там, где родитель принимает решение.</div>
+        </div>
+      </section>
+
+      <!-- 05 -->
+      <section class="board-screen" id="screen-faq" role="tabpanel" aria-labelledby="tab-faq" data-screen="faq" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 05</span>
+            <h2>Вопросы</h2>
+            <p>Семнадцать реальных вопросов в трёх группах. Отвечают на страхи «мне поставят диагноз», «ребёнок не усидит», «меня заставят покупать курс».</p>
+          </div>
+          <a class="board-open" href="faq.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="faq.html" title="Вопросы — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="faq.html" title="Вопросы — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Нативные аккордеоны</strong> &lt;details&gt; / &lt;summary&gt;: работают с клавиатуры и без JavaScript.</div>
+          <div class="board-note"><strong>Без обещаний</strong> Ответы про занятия, диагноз и динамику честные: «зависит», «предложу, если вижу основания».</div>
+          <div class="board-note"><strong>Ведёт к действию</strong> Внизу — «Не нашли ответ? Напишите» и кнопка на форму.</div>
+        </div>
+      </section>
+
+      <!-- 06 -->
+      <section class="board-screen" id="screen-contact" role="tabpanel" aria-labelledby="tab-contact" data-screen="contact" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 06</span>
+            <h2>Запись</h2>
+            <p>Короткая форма без лишних вопросов. Рядом — как связаться, что будет после заявки и предупреждение об экстренной помощи. Форма демонстрационная: данные никуда не уходят.</p>
+          </div>
+          <a class="board-open" href="contact.html" target="_blank" rel="noopener">Открыть страницу ↗</a>
+        </div>
+        <div class="board-previews">
+          <div class="board-frame"><iframe src="contact.html" title="Запись — desktop" loading="lazy"></iframe></div>
+          <div class="board-phone-wrap">
+            <div class="board-phone"><div class="board-phone-screen"><iframe src="contact.html" title="Запись — mobile" loading="lazy"></iframe></div></div>
+            <span class="board-caption">Mobile · 390 × 844</span>
+          </div>
+        </div>
+        <div class="board-notes">
+          <div class="board-note"><strong>Минимум полей</strong> Имя, контакт, возраст, пара слов о ситуации, формат. Никаких диагнозов и документов в первой форме.</div>
+          <div class="board-note"><strong>Демо-режим</strong> После отправки показывается success-состояние с именем. Данные не отправляются и не сохраняются.</div>
+          <div class="board-note"><strong>Безопасность</strong> Отдельный чекбокс согласия, ссылки на политику, предупреждение не присылать меддокументы.</div>
+        </div>
+      </section>
+
+      <!-- 07 -->
+      <section class="board-screen" id="screen-style" role="tabpanel" aria-labelledby="tab-style" data-screen="style" hidden>
+        <div class="board-screen-head">
+          <div>
+            <span class="board-eyebrow">Экран 07</span>
+            <h2>Стиль «Тёплый редакционный»</h2>
+            <p>Рабочая гипотеза визуального языка: тёплая бумага, тёмно-зелёный, терракота, антиква в заголовках и спокойный гротеск в тексте. Без «клинической» стерильности и детского праздника.</p>
+          </div>
+        </div>
+
+        <div class="style-grid">
+          <article class="style-card">
+            <span class="board-eyebrow">Палитра</span>
+            <h3>Тёплые земляные цвета</h3>
+            <div class="swatches">
+              <span class="swatch"><i style="background:#F6F1E8"></i>Крем · фон<br>#F6F1E8</span>
+              <span class="swatch"><i style="background:#1D493E"></i>Лес · основной<br>#1D493E</span>
+              <span class="swatch"><i style="background:#D97757"></i>Терракота · акцент<br>#D97757</span>
+              <span class="swatch"><i style="background:#F1D4C2"></i>Персик · тепло<br>#F1D4C2</span>
+              <span class="swatch"><i style="background:#DFE9E0"></i>Шалфей · пауза<br>#DFE9E0</span>
+              <span class="swatch"><i style="background:#E4B45E"></i>Золото · деталь<br>#E4B45E</span>
+            </div>
+            <p>Тёмно-зелёный держит структуру и доверие, терракота ведёт по акцентам, персик и шалфей дают воздух. Нет «медицинского» синего и тревожного красного.</p>
+          </article>
+
+          <article class="style-card">
+            <span class="board-eyebrow">Типографика</span>
+            <div class="type-sample">Помогу понять, <em>почему ребёнку трудно учиться,</em> — и что делать дальше.</div>
+            <div class="type-meta"><span>Заголовки — Georgia, 400–700</span><span>Текст — Segoe UI / system-ui</span><span>17–18 px, интерлиньяж 1.6</span></div>
+            <p style="margin-top: 14px;">Шрифты системные и локальные: не требуют загрузки из внешних сервисов. Антиква в заголовках создаёт ощущение письма и книги, а не рекламного лендинга.</p>
+          </article>
+
+          <article class="style-card style-card--wide">
+            <span class="board-eyebrow">Принципы</span>
+            <div class="style-principles">
+              <div class="style-principle"><strong>Тепло, не сюсюкая</strong><span>Уважительный тон, человеческие слова, никакого «малышкового» инфантилизма.</span></div>
+              <div class="style-principle"><strong>Ясно, не упрощая</strong><span>Короткие абзацы, подзаголовки-вопросы, объяснение терминов и честные оговорки.</span></div>
+              <div class="style-principle"><strong>Честно, без запугивания</strong><span>Нет таймеров, «окно закрывается» и «единственный в городе».</span></div>
+              <div class="style-principle"><strong>Тихо, но заметно</strong><span>Тёплая бумага, крупная антиква, рукописные акценты, портрет-иллюстрация.</span></div>
+            </div>
+          </article>
+
+          <article class="style-card">
+            <span class="board-eyebrow">Компоненты</span>
+            <h3>Спокойные, но живые</h3>
+            <p>Скруглённые карточки, кнопки-пилюли, тонкие линии, мягкие тени. Главный CTA — тёмно-зелёный, второстепенный — прозрачный с обводкой.</p>
+            <div class="component-row">
+              <span class="btn btn-primary">Записаться на знакомство</span>
+              <span class="btn btn-outline">Как проходит оценка</span>
+              <span class="btn btn-soft">Начать с разговора</span>
+            </div>
+          </article>
+
+          <article class="style-card">
+            <span class="board-eyebrow">Чего нет</span>
+            <h3>Клинических клише</h3>
+            <p>Белых халатов, стетоскопов, стоковых улыбающихся детей, синих градиентов, капельниц-метафор, слова «лечение», «диагноз» и «пациенты». Вместо этого — частная практика, бумага, портрет и ясный язык.</p>
+            <p style="margin-top: 11px;">Иллюстрация-портрет — временная заглушка: на реальном сайте её заменит фотография специалиста.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="board-footer">
+        <strong>M1 · 21.12.2026.</strong> Все имена, цены, контакты, отзывы, образование и документы вымышлены. Иллюстрация — рисованная заглушка, не фотография реального человека. Правовые тексты — шаблоны, требуют проверки юристом. Стек прототипа: статический HTML, CSS, vanilla JS; без сборки, внешних CDN, шрифтов и аналитики.
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.board-tab'));
+      var screens = Array.prototype.slice.call(document.querySelectorAll('.board-screen'));
+
+      function activate(id, updateHash) {
+        var found = false;
+        tabs.forEach(function (tab) {
+          var selected = tab.dataset.tab === id;
+          tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+          tab.tabIndex = selected ? 0 : -1;
+          if (selected) found = true;
+        });
+        if (!found) return;
+        screens.forEach(function (screen) {
+          screen.hidden = screen.dataset.screen !== id;
+        });
+        var active = document.querySelector('.board-tab[data-tab="' + id + '"]');
+        if (active) active.focus({ preventScroll: true });
+        if (updateHash) {
+          if (history.replaceState) history.replaceState(null, '', '#' + id);
+          else location.hash = id;
+        }
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () { activate(tab.dataset.tab, true); });
+        tab.addEventListener('keydown', function (event) {
+          if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+          event.preventDefault();
+          var next = i;
+          if (event.key === 'ArrowRight') next = (i + 1) % tabs.length;
+          if (event.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+          if (event.key === 'Home') next = 0;
+          if (event.key === 'End') next = tabs.length - 1;
+          tabs[next].focus();
+          activate(tabs[next].dataset.tab, true);
+        });
+      });
+
+      var initial = (location.hash || '').replace('#', '');
+      if (initial && document.querySelector('.board-tab[data-tab="' + initial + '"]')) {
+        tabs.forEach(function (tab) { tab.setAttribute('aria-selected', tab.dataset.tab === initial ? 'true' : 'false'); });
+        screens.forEach(function (screen) { screen.hidden = screen.dataset.screen !== initial; });
+      } else {
+        tabs.forEach(function (tab, i) { tab.tabIndex = i === 0 ? 0 : -1; });
+      }
+    })();
+  </script>
+</body>
+</html>
