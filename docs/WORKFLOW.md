@@ -28,10 +28,18 @@
 
 ## Git
 
-- Ветка `main`; репозиторий приватный.
+- Ветка `main`; репозиторий публичный с 22.12.2026 (D-009). Всё, что попадает в git, видно всем.
 - Коммиты: `docs: ...`, `feat: ...`, `fix: ...`, `chore: ...`.
 - Секреты, реальные ПДн и прод-данные в репозиторий не попадают.
 - Remote: `git@github.com:GennadyZh/child-neuropsychologist.git`.
+
+## Публикация
+
+- Демо: https://gennadyzh.github.io/child-neuropsychologist/ (GitHub Pages, HTTPS).
+- Любой push в `main` запускает `.github/workflows/pages.yml`: он публикует содержимое `prototype/` как артефакт Pages. Собственного домена и Jekyll нет.
+- Статус деплоя — в GitHub Actions (workflow «Deploy GitHub Pages») или через API `repos/GennadyZh/child-neuropsychologist/pages`.
+- После push проверять live-версию: все страницы 200, ассеты 200, 0 ошибок консоли, мобильное меню и форма. Не считать публикацию завершённой только по зелёному workflow.
+- Демо остаётся с `noindex,nofollow`; это витрина M1, а не поисковая страница реального специалиста.
 
 ## Чего не делать
 
@@ -39,4 +47,3 @@
 - Не добавлять медицинские обещания и сомнительные методы.
 - Не начинать M2 до согласования M1.
 - Не копить решения только в чате — записывать в `docs/DECISIONS.md`.
-

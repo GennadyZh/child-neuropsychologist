@@ -2,15 +2,16 @@
 
 Макет сайта частной практики детского нейропсихолога. **Один специалист, высшее немедицинское образование.** Не клиника: спокойный разговор, понятная оценка, честные границы.
 
-> **Статус:** M1 — дизайн-прототип собран и ждёт согласования. Приложения и сборки пока нет. Все имена, цены, контакты, отзывы и документы — **вымышленные демо-данные**.
+> **Статус:** M1 — дизайн-прототип собран, опубликован на GitHub Pages и ждёт согласования. Приложения и сборки пока нет. Все имена, цены, контакты, отзывы и документы — **вымышленные демо-данные**.
 
-GitHub: https://github.com/GennadyZh/child-neuropsychologist (приватный)
+**Демо:** https://gennadyzh.github.io/child-neuropsychologist/  
+**GitHub:** https://github.com/GennadyZh/child-neuropsychologist (публичный, только демо-данные)
 
 ![Доска дизайн-прототипа M1](prototype/screenshots/m1-board.png)
 
 ## Открыть макет
 
-Откройте [prototype/index.html](prototype/index.html) в браузере — сборка не нужна.
+Откройте [демо на GitHub Pages](https://gennadyzh.github.io/child-neuropsychologist/) или локальный [prototype/index.html](prototype/index.html) в браузере — сборка не нужна.
 
 На доске прототипа переключаются экраны:
 
@@ -49,6 +50,7 @@ GitHub: https://github.com/GennadyZh/child-neuropsychologist (приватный
 - **Ссылки:** все локальные ссылки и якоря ведут на существующие файлы; 0 битых ссылок.
 - **Доступность:** axe-core (WCAG 2.1/2.2 A/AA + best-practice) — 0 нарушений на всех страницах в desktop и mobile.
 - **Доска:** 7 вкладок, 12 iframe-превью, переключение и hash-навигация работают.
+- **Публикация:** GitHub Actions workflow [pages.yml](.github/workflows/pages.yml) собирает `prototype/` и публикует на GitHub Pages при push в `main`; HTTPS принудительный. Live-проверка 22.12.2026: все 8 адресов и ассеты отвечают 200, ошибок консоли нет, мобильное меню и демо-форма работают; страницы остаются с `noindex,nofollow` как демонстрационные.
 
 Результаты проверки зафиксированы в [docs/STATE.md](docs/STATE.md). Скриншоты сняты локальным Chrome в headless-режиме; внешние сервисы не использовались.
 
